@@ -6,8 +6,9 @@
 class LinearAllocator : public Allocator{
     protected:
     
-        void* m_start_ptr = nullptr;  //beginning of memory block
+        void* m_begin = nullptr;  //beginning of memory block
         std::size_t m_offset;  //track memory usage 
+        std::size_t m_used;
     
     public:
     
