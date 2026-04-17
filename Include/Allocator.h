@@ -13,6 +13,7 @@ class Allocator{
         virtual ~Allocator() = default;
 
         [[nodiscard]] virtual void* Allocate(const std::size_t size, const std::size_t allignment = 0) = 0;
+        [[nodiscard]] std::size_t GetPeak() const noexcept { return m_peak; }
 
         virtual void Free(void* ptr) = 0;
 
