@@ -11,7 +11,7 @@ class PoolAllocator : public Allocator {
     public:
         PoolAllocator(const std::size_t totalSize, const std::size_t chunkSize); // Construcotor to initialize the pool allocator with total size and chunk size    
 
-        virtual ~PoolAllocator() = default;
+        virtual ~PoolAllocator();
         
         virtual void* Allocate(const std::size_t size, const std::size_t alignment = 0) override;
 
